@@ -1,0 +1,196 @@
+:root {
+  /* ========================================= */
+  /*               BASE THEME (LIGHT)          */
+  /* ========================================= */
+
+  /* Backgrounds - Softened for less glare */
+  --bg-primary: #eaeff5;
+  /* Platinum Grey - darker than white but very clean */
+  --bg-secondary: #f8fafc;
+  /* Very light grey for sidebars */
+  --bg-tertiary: #e2e8f0;
+  /* Muted grey for hover/inputs */
+  --bg-card: #ffffff;
+  /* Pure white cards pop against the platinum background */
+  --bg-card-hover: #fcfcfc;
+
+  /* Accents - BROKEN YELLOW (MOUTARDE/DORE) */
+  --primary-color: #ca8a04;
+  /* Yellow 600 - "Jaune Cassé" / Moutarde */
+  --primary-dark: #a16207;
+  /* Yellow 700 - Darker Ochre */
+  --primary-light: #facc15;
+  /* Yellow 400 - Softer Gold */
+  --primary-glow: rgba(202, 138, 4, 0.3);
+
+  /* Secondary Accents - Dark Anthracite */
+  --secondary-color: #1f2937;
+  /* Gray 800 */
+  --secondary-dark: #111827;
+  /* Gray 900 */
+  --secondary-light: #374151;
+  /* Gray 700 */
+
+  /* Keep functional colors */
+  --success-color: #059669;
+  /* Darker Green to match muted theme */
+  --success-dark: #064e3b;
+  --success-light: #34d399;
+  --success-glow: rgba(5, 150, 105, 0.15);
+
+  --danger-color: #dc2626;
+  /* Darker Red */
+  --danger-dark: #991b1b;
+  --danger-light: #f87171;
+
+  --warning-color: #f59e0b;
+  --warning-dark: #d97706;
+  --warning-light: #fbbf24;
+
+  --info-color: #3b82f6;
+  --info-dark: #2563eb;
+  --info-light: #60a5fa;
+
+  /* Typography */
+  --text-primary: #111827;
+  /* Gray 900 */
+  --text-secondary: #4b5563;
+  /* Gray 600 */
+  --text-tertiary: #9ca3af;
+  /* Gray 400 */
+  --text-muted: #d1d5db;
+  /* Gray 300 */
+
+  /* Borders */
+  --border-color: #e5e7eb;
+  /* Gray 200 */
+  --border-light: #f3f4f6;
+  --border-strong: #d1d5db;
+
+  /* Shadows - Crisp & Sharp */
+  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+  --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+  --shadow-glow-purple: none;
+  /* Removed */
+  --shadow-glow-green: none;
+  /* Removed */
+
+  /* Gradients - Yellow */
+  --gradient-primary: linear-gradient(135deg, #fbbf24 0%, #f59e0b 100%);
+  --gradient-secondary: linear-gradient(135deg, #1f2937 0%, #000000 100%);
+  --gradient-success: linear-gradient(135deg, #059669 0%, #047857 100%);
+  --gradient-dark: linear-gradient(135deg, #f3f4f6 0%, #e5e7eb 100%);
+
+  /* Misc */
+  --glass-bg: rgba(255, 255, 255, 0.8);
+  --glass-border: rgba(255, 255, 255, 0.6);
+
+  /* Spacing */
+  --spacing-xs: 0.25rem;
+  --spacing-sm: 0.5rem;
+  --spacing-md: 1rem;
+  --spacing-lg: 1.5rem;
+  --spacing-xl: 2rem;
+  --spacing-2xl: 3rem;
+  --spacing-3xl: 4rem;
+
+  /* Typography */
+  --font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+  --font-family-mono: 'JetBrains Mono', 'Fira Code', monospace;
+
+  --font-size-xs: 0.75rem;
+  --font-size-sm: 0.875rem;
+  --font-size-md: 1rem;
+  --font-size-lg: 1.125rem;
+  --font-size-xl: 1.25rem;
+  --font-size-2xl: 1.5rem;
+  --font-size-3xl: 1.875rem;
+  --font-size-4xl: 2.25rem;
+  --font-size-5xl: 3rem;
+
+  --font-weight-normal: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+
+  /* Transitions */
+  --transition-fast: 150ms cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-medium: 300ms cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-slow: 500ms cubic-bezier(0.4, 0, 0.2, 1);
+
+  /* Layout */
+  --sidebar-width: 260px;
+  --navbar-height: 70px;
+
+  /* Z-index */
+  --z-dropdown: 1000;
+  --z-sticky: 1020;
+  --z-fixed: 1030;
+  --z-modal-backdrop: 1040;
+  --z-modal: 1050;
+  --z-tooltip: 1070;
+}
+
+/* ========================================= */
+/*               DARK THEME                  */
+/* ========================================= */
+[data-theme="dark"] {
+  /* Backgrounds */
+  --bg-primary: #000000;
+  /* Pure Black */
+  --bg-secondary: #0f0f0f;
+  /* Almost Black */
+  --bg-tertiary: #1a1a1a;
+  /* Dark Gray */
+  --bg-card: #121212;
+  /* Material Dark */
+  --bg-card-hover: #1e1e1e;
+
+  /* Accents - Yellow pops on black */
+  --primary-color: #fbbf24;
+  /* Amber 400 */
+  --primary-dark: #f59e0b;
+  --primary-light: #fcd34d;
+  --primary-glow: rgba(251, 191, 36, 0.4);
+
+  --secondary-color: #374151;
+  --secondary-dark: #1f2937;
+  --secondary-light: #4b5563;
+
+  /* Keep functional colors readable but slightly desaturated if needed */
+  /* Using same values often works well on black if contrast is sufficient */
+
+  /* Typography */
+  --text-primary: #ffffff;
+  /* White */
+  --text-secondary: #a1a1aa;
+  /* Gray 400 */
+  --text-tertiary: #52525b;
+  /* Gray 600 */
+  --text-muted: #3f3f46;
+  /* Gray 700 */
+
+  /* Borders */
+  --border-color: #27272a;
+  /* Gray 800 */
+  --border-light: #18181b;
+  /* Gray 900 */
+  --border-strong: #3f3f46;
+  /* Gray 700 */
+
+  /* Shadows */
+  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.5);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.6);
+  --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.7);
+
+  /* Gradients */
+  --gradient-primary: linear-gradient(135deg, #fbbf24 0%, #d97706 100%);
+  --gradient-secondary: linear-gradient(135deg, #374151 0%, #1f2937 100%);
+  --gradient-dark: linear-gradient(135deg, #121212 0%, #000000 100%);
+
+  --glass-bg: rgba(0, 0, 0, 0.8);
+  --glass-border: rgba(255, 255, 255, 0.1);
+}

@@ -1,0 +1,206 @@
+/* Sidebar Styles - Premium Dark Theme Forced */
+.sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 280px;
+    height: 100vh;
+    /* Force BROKEN YELLOW background (Jaune Cassé / Moutarde) */
+    background: linear-gradient(180deg, #ca8a04 0%, #a16207 100%);
+    border-right: 1px solid rgba(255, 255, 255, 0.2);
+    display: flex;
+    flex-direction: column;
+    transition: transform var(--transition-normal);
+    z-index: var(--z-fixed);
+    color: #ffffff;
+    /* White text on dark yellow looks premium */
+}
+
+/* Ensure Logo looks good on dark */
+.sidebar-header {
+    padding: var(--spacing-xl);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.sidebar-logo {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-md);
+}
+
+.logo-image-sidebar {
+    width: 45px;
+    height: 45px;
+    object-fit: contain;
+    filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.1));
+    /* Subtle shadow for depth */
+}
+
+/* Remove old vector icon styles if no longer needed, or keep for fallback */
+
+.logo-text h2 {
+    font-size: var(--font-size-lg);
+    font-weight: var(--font-weight-bold);
+    margin: 0;
+    line-height: 1.2;
+    color: #ffffff;
+    /* White text */
+}
+
+.logo-subtitle {
+    font-size: var(--font-size-xs);
+    color: rgba(255, 255, 255, 0.8);
+    margin: 0;
+}
+
+/* Navigation */
+.sidebar-nav {
+    flex: 1;
+    overflow-y: auto;
+    padding: var(--spacing-lg) 0;
+}
+
+.nav-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.nav-item {
+    margin-bottom: var(--spacing-xs);
+}
+
+.nav-link {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-md);
+    padding: var(--spacing-md) var(--spacing-xl);
+    color: rgba(255, 255, 255, 0.85);
+    /* White opacity for better contrast on yellow */
+    text-decoration: none;
+    transition: all var(--transition-fast);
+    position: relative;
+    border-right: 3px solid transparent;
+}
+
+.nav-link:hover {
+    color: #ffffff;
+    background: rgba(0, 0, 0, 0.1);
+    /* Darken on hover */
+}
+
+.nav-link.active {
+    color: #fef3c7;
+    /* Pale Yellow / Off-white text */
+    background: #713f12;
+    /* Dark Brown / Bronze background */
+    font-weight: var(--font-weight-semibold);
+    border-right-color: #fef3c7;
+    box-shadow: inset 4px 0 0 0 rgba(0, 0, 0, 0.2);
+}
+
+.nav-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.nav-label {
+    font-weight: var(--font-weight-medium);
+}
+
+/* Remove old indicator */
+.active-indicator {
+    display: none;
+}
+
+/* Footer & User Profile */
+.sidebar-footer {
+    padding: var(--spacing-md) var(--spacing-xl);
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    background: rgba(0, 0, 0, 0.2);
+    /* Slightly darker footer */
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--spacing-sm);
+}
+
+.user-profile {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-md);
+    flex: 1;
+    min-width: 0;
+}
+
+.user-avatar {
+    width: 40px;
+    height: 40px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    flex-shrink: 0;
+}
+
+.user-info {
+    min-width: 0;
+}
+
+.user-name {
+    margin: 0;
+    font-weight: var(--font-weight-semibold);
+    font-size: var(--font-size-sm);
+    color: #ffffff;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.user-role {
+    margin: 0;
+    font-size: var(--font-size-xs);
+    color: rgba(255, 255, 255, 0.8);
+}
+
+/* Auth Buttons */
+.logout-button,
+.theme-toggle-button {
+    background: transparent;
+    border: none;
+    color: #ffffff;
+    /* White buttons */
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all var(--transition-fast);
+}
+
+.logout-button:hover {
+    background: rgba(255, 255, 255, 0.2);
+    color: #ffffff;
+}
+
+.theme-toggle-button:hover {
+    background: rgba(255, 255, 255, 0.2);
+    color: #ffffff;
+}
+
+/* Mobile Responsive */
+@media (max-width: 1024px) {
+    .sidebar {
+        transform: translateX(-100%);
+    }
+
+    .sidebar.open {
+        transform: translateX(0);
+        box-shadow: 4px 0 24px rgba(0, 0, 0, 0.5);
+    }
+}

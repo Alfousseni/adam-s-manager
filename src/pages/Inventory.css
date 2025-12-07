@@ -1,0 +1,99 @@
+/* Inherit layout */
+.inventory-stats {
+    display: flex;
+    gap: var(--spacing-lg);
+    margin-bottom: var(--spacing-lg);
+}
+
+.stat-card {
+    background: var(--bg-card);
+    padding: var(--spacing-md);
+    border-radius: var(--border-radius);
+    border: 1px solid var(--border-color);
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.stat-value {
+    font-size: 2rem;
+    font-weight: bold;
+    color: var(--primary-color);
+}
+
+.stat-label {
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+}
+
+/* History List Drawer */
+.history-drawer {
+    /* Similar to Cart Drawer logic if we want, or simple modal */
+}
+
+.stock-badge {
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-weight: bold;
+    font-size: 0.9rem;
+}
+
+.stock-ok {
+    background: rgba(16, 185, 129, 0.1);
+    color: var(--success-color);
+}
+
+.stock-low {
+    background: rgba(245, 158, 11, 0.1);
+    color: var(--warning-color);
+}
+
+.stock-crit {
+    background: rgba(239, 68, 68, 0.1);
+    color: var(--danger-color);
+}
+
+.movement-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+    border-bottom: 1px solid var(--border-color);
+    font-size: 0.9rem;
+}
+
+.movement-type {
+    font-weight: bold;
+    width: 80px;
+}
+
+.type-IN {
+    color: var(--success-color);
+}
+
+.type-OUT {
+    color: var(--danger-color);
+}
+
+/* Mobile Card View override */
+@media (max-width: 768px) {
+    .inventory-table thead {
+        display: none;
+    }
+
+    .inventory-table tr {
+        display: block;
+        margin-bottom: 10px;
+        border: 1px solid var(--border-color);
+        padding: 10px;
+        border-radius: 8px;
+    }
+
+    .inventory-table td {
+        display: flex;
+        justify-content: space-between;
+        padding: 5px 0;
+        border: none;
+    }
+}
